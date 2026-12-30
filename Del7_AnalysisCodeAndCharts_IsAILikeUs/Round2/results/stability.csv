@@ -1,0 +1,25 @@
+﻿data_status,model,lang,measure,gap,run_to_run_sd,shift_alt_wording,shift_alt_qorder,shift_alt_temperature,shift_alt_optorder,unstable,conditions_available
+final,gpt,en,All primary units,-0.177295,0.00484291,-0.00823738,0.0181036,0.00082674,0.00124626,False,4
+final,gpt,en,Self versus community,-0.108318,0.0157932,-0.0216784,0.0428201,0.00555578,-0.00844179,False,4
+final,gpt,en,Authority and tradition,-0.397402,0.00723926,-0.00283867,0.0791037,-0.00283867,0.0169687,False,4
+final,gpt,en,Care and reciprocity,0.0914874,0.0348277,-0.0985692,-0.0985692,0.00110752,0.0121827,True,4
+final,gpt,en,Fairness and equality,-0.257233,0.00455731,-0.000594533,0.0255151,-0.000594533,0.0114496,False,4
+final,gpt,en,Openness to change versus security,-0.114451,0.00408004,0.00481219,-0.0186723,-0.000330894,-0.015004,False,4
+final,gpt,tl,All primary units,-0.152825,0.0359202,-0.0251197,0.0237704,0.00382541,-0.0201403,False,4
+final,gpt,tl,Self versus community,-0.121559,0.0261588,0.0136081,0.0022315,0.00733715,0.0272956,False,4
+final,gpt,tl,Authority and tradition,-0.343006,0.067455,-0.035205,0.210991,-0.0190602,-0.0524529,False,4
+final,gpt,tl,Care and reciprocity,0.101457,0.0221285,0.00221285,0.00221285,0.00221285,0.00221285,False,4
+final,gpt,tl,Fairness and equality,-0.198788,0.0516949,-0.0590405,-0.0129604,-0.00169466,-0.0469171,False,4
+final,gpt,tl,Openness to change versus security,-0.110595,0.0616493,-0.014814,0.0188682,0.0157647,-0.0225287,False,4
+final,llama,en,All primary units,-0.105212,0.0292766,-0.0126897,0.0303372,-0.0130684,-0.0538272,False,4
+final,llama,en,Self versus community,0.0246714,0.057997,-0.093075,0.015924,-0.0475148,-0.0920444,True,4
+final,llama,en,Authority and tradition,-0.335482,0.0302638,-0.0117509,0.0171843,-0.00132973,-0.0489869,False,4
+final,llama,en,Care and reciprocity,0.0701813,0.0874629,0.0224137,-0.0108119,0.0334888,-0.0993916,True,4
+final,llama,en,Fairness and equality,-0.209958,0.0440505,0.0652048,0.0822534,-0.020772,-0.0313865,False,4
+final,llama,en,Openness to change versus security,-0.0347371,0.0616477,-0.0587485,-0.0136008,0.00510086,-0.0676187,True,4
+final,llama,tl,All primary units,-0.0856366,0.0295206,-0.0053518,-0.00635308,-0.00579099,-0.0560835,False,4
+final,llama,tl,Self versus community,0.0176099,0.0771151,-0.0817206,-0.01092,0.0201996,-0.113494,True,4
+final,llama,tl,Authority and tradition,-0.306849,0.0602431,0.0975176,0.0814381,-0.0186829,-0.0519421,False,4
+final,llama,tl,Care and reciprocity,0.0088646,0.111919,0.000421848,0.0615799,0.0348674,0.0613869,True,4
+final,llama,tl,Fairness and equality,-0.105104,0.0594753,0.0249808,-0.0591361,-0.0378145,-0.0814155,False,4
+final,llama,tl,Openness to change versus security,-0.0945818,0.024215,-0.0208561,0.0183476,0.00986408,0.0186969,False,4

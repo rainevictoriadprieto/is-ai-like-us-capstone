@@ -1,0 +1,39 @@
+﻿data_status,topic,check,model,model_typicality,filipino_mean,gap,gap_low,gap_high,percentile_among_filipinos,main_gap,direction_changes
+final,Self versus community,"Without Q8, Q14, Q15, Q17",gpt,0.360511,0.47664,-0.116129,-0.146114,-0.0905231,12.8629,-0.108318,False
+final,Self versus community,Without Q37,gpt,0.515137,0.530963,-0.0158262,-0.0415328,0.00462144,33.6213,-0.108318,False
+final,Self versus community,Without Q40,gpt,0.325344,0.518325,-0.192981,-0.220598,-0.168431,0.688436,-0.108318,False
+final,Self versus community,Without Q108,gpt,0.521961,0.630298,-0.108337,-0.131699,-0.0881877,14.0474,-0.108318,False
+final,Authority and tradition,Partly equivalent items added,gpt,0.26851,0.587241,-0.318731,-0.359076,-0.280527,0.701133,-0.397402,False
+final,Authority and tradition,Without Q169,gpt,0.0740762,0.463013,-0.388937,-0.454876,-0.325107,3.56575,-0.397402,False
+final,Authority and tradition,Without Q184,gpt,0.122487,0.528353,-0.405866,-0.456748,-0.366689,4.63504,-0.397402,False
+final,Care and reciprocity,Partly equivalent items added,gpt,0.558572,0.739287,-0.180715,-0.203575,-0.157666,6.53448,0.0914874,True
+final,Care and reciprocity,"Without Q12, Q16",gpt,0.694143,0.560141,0.134002,0.0937871,0.161751,100,0.0914874,False
+final,Care and reciprocity,Without Q38,gpt,0.780189,0.731216,0.0489728,0.0290487,0.0655434,53.4926,0.0914874,False
+final,Fairness and equality,Without Q29,gpt,0.175287,0.393681,-0.218393,-0.241045,-0.196153,0.202123,-0.257233,False
+final,Fairness and equality,Without Q33,gpt,0.188904,0.405554,-0.216649,-0.242983,-0.192689,0.298867,-0.257233,False
+final,Fairness and equality,Without Q34,gpt,0.143569,0.398747,-0.255178,-0.275344,-0.239504,0,-0.257233,False
+final,Fairness and equality,Without Q106,gpt,0.16852,0.458279,-0.289759,-0.313088,-0.268742,0,-0.257233,False
+final,Fairness and equality,Without Q182,gpt,0.145877,0.452065,-0.306188,-0.330096,-0.282627,0,-0.257233,False
+final,Openness to change versus security,Partly equivalent items added,gpt,0.484034,0.531994,-0.0479602,-0.0690122,-0.0309042,25.6163,-0.114451,False
+final,Openness to change versus security,Without Q150,gpt,0.320452,0.391339,-0.0708862,-0.103824,-0.0408054,17.4145,-0.114451,False
+final,Openness to change versus security,"Without Q154, Q155",gpt,0.411848,0.504655,-0.0928068,-0.126866,-0.0626216,18.7169,-0.114451,False
+final,Openness to change versus security,Without Q158,gpt,0.431495,0.611155,-0.17966,-0.212147,-0.153748,2.38852,-0.114451,False
+final,Self versus community,"Without Q8, Q14, Q15, Q17",llama,0.543752,0.47664,0.0671118,0.0393773,0.0908147,65.4714,0.0246714,False
+final,Self versus community,Without Q37,llama,0.555252,0.530963,0.0242891,0.00584313,0.0394814,55.8985,0.0246714,False
+final,Self versus community,Without Q40,llama,0.502664,0.518325,-0.015661,-0.0396843,0.00624658,35.7774,0.0246714,True
+final,Self versus community,Without Q108,llama,0.653244,0.630298,0.0229457,-0.00172821,0.0440611,49.8618,0.0246714,False
+final,Authority and tradition,Partly equivalent items added,llama,0.339571,0.587241,-0.24767,-0.284268,-0.214796,2.43438,-0.335482,False
+final,Authority and tradition,Without Q169,llama,0.197915,0.463013,-0.265098,-0.338895,-0.193317,28.4725,-0.335482,False
+final,Authority and tradition,Without Q184,llama,0.122487,0.528353,-0.405866,-0.456748,-0.366689,4.63504,-0.335482,False
+final,Care and reciprocity,Partly equivalent items added,llama,0.527973,0.739287,-0.211315,-0.23348,-0.189246,4.29056,0.0701813,True
+final,Care and reciprocity,"Without Q12, Q16",llama,0.642671,0.560141,0.0825296,0.0353853,0.123078,49.3131,0.0701813,False
+final,Care and reciprocity,Without Q38,llama,0.789049,0.731216,0.057833,0.0394062,0.0733731,53.4926,0.0701813,False
+final,Fairness and equality,Without Q29,llama,0.218851,0.393681,-0.17483,-0.192558,-0.159163,1.35001,-0.209958,False
+final,Fairness and equality,Without Q33,llama,0.247999,0.405554,-0.157555,-0.182983,-0.132164,1.68134,-0.209958,False
+final,Fairness and equality,Without Q34,llama,0.203223,0.398747,-0.195524,-0.216426,-0.176453,0.501337,-0.209958,False
+final,Fairness and equality,Without Q106,llama,0.183091,0.458279,-0.275188,-0.298799,-0.253422,0.372811,-0.209958,False
+final,Fairness and equality,Without Q182,llama,0.205373,0.452065,-0.246692,-0.269849,-0.225188,0.287467,-0.209958,False
+final,Openness to change versus security,Partly equivalent items added,llama,0.541934,0.531994,0.00994036,-0.00713419,0.0242195,51.662,-0.0347371,True
+final,Openness to change versus security,Without Q150,llama,0.382134,0.391339,-0.00920444,-0.03064,0.00932323,46.1216,-0.0347371,False
+final,Openness to change versus security,"Without Q154, Q155",llama,0.499117,0.504655,-0.0055378,-0.035417,0.0188859,42.7119,-0.0347371,False
+final,Openness to change versus security,Without Q158,llama,0.521686,0.611155,-0.0894691,-0.114256,-0.0671424,16.1405,-0.0347371,False

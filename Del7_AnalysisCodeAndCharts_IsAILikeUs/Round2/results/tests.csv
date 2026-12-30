@@ -1,0 +1,8 @@
+﻿data_status,hypothesis,comparison,status,statistic,ci_low,ci_high,p,p_holm_of_7,significant
+final,H1,gpt,tested,0.177295,0.164182,0.193518,0.00019996,0.00139972,True
+final,H1,llama,tested,0.105212,0.0939368,0.119261,0.00019996,0.00139972,True
+final,H2,gpt,tested,0.0244695,0.0167042,0.0328431,0.00019996,0.00139972,True
+final,H2,llama,tested,0.0195753,0.00968304,0.0291949,0.00019996,0.00139972,True
+final,H3,age_group,tested,0.0109369,-0.00335388,0.0266701,0.0761848,0.228554,False
+final,H3,education,tested,0.00883009,-0.0102607,0.0275936,0.178164,0.356329,False
+final,H3,income,tested,0.0127663,-0.0226379,0.0429587,0.227754,0.356329,False

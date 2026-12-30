@@ -1,0 +1,10 @@
+﻿data_status,test,variable,higher,lower,model,statistic,statistic_low,statistic_high,boot_se,boot_shift,p,p_centred_on_estimate,p_centred_on_mean
+final,H3,age_group,18-29,60 and over,average,0.0109369,-0.00335388,0.0266701,0.00766599,0.000476058,0.0761848,0.0863827,0.0761848
+final,,age_group,18-29,60 and over,gpt,0.00887109,-0.0102313,0.0306966,0.0104963,0.000866716,,,
+final,,age_group,18-29,60 and over,llama,0.0130027,-0.00109671,0.0278014,0.00735499,8.53999e-05,,,
+final,H3,education,Post-secondary or tertiary,Primary or less,average,0.00883009,-0.0102607,0.0275936,0.00962862,-0.0002543,0.178164,0.170966,0.178164
+final,,education,Post-secondary or tertiary,Primary or less,gpt,0.00622052,-0.0185893,0.0310986,0.0126582,-3.41977e-05,,,
+final,,education,Post-secondary or tertiary,Primary or less,llama,0.0114397,-0.00686959,0.0292834,0.00921469,-0.000474401,,,
+final,H3,income,Steps 8-10,Steps 1-3,average,0.0127663,-0.0226379,0.0429587,0.0169046,-0.00314633,0.227754,0.177964,0.227754
+final,,income,Steps 8-10,Steps 1-3,gpt,0.0143286,-0.0245427,0.0477544,0.0188004,-0.00323643,,,
+final,,income,Steps 8-10,Steps 1-3,llama,0.0112039,-0.0300156,0.0443295,0.0192338,-0.00305624,,,

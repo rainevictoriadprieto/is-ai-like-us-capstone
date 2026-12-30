@@ -1,0 +1,29 @@
+﻿data_status,comparison,variable,group,n,similarity,similarity_corrected
+final,Model against all Filipinos,,gpt,30,0.337041,0.378743
+final,Model against all Filipinos,,llama,30,0.52814,0.569948
+final,Subgroup against the rest,sex,Women,600,0.994164,0.997949
+final,Subgroup against the rest,sex,Men,600,0.994164,0.997983
+final,Subgroup against the rest,age_group,18-29,273,0.992527,0.997944
+final,Subgroup against the rest,age_group,30-44,384,0.99508,0.999417
+final,Subgroup against the rest,age_group,45-59,315,0.993557,0.998509
+final,Subgroup against the rest,age_group,60 and over,228,0.993064,0.999209
+final,Subgroup against the rest,education,Primary or less,401,0.988983,0.99324
+final,Subgroup against the rest,education,Secondary,525,0.99504,0.998884
+final,Subgroup against the rest,education,Post-secondary or tertiary,274,0.988584,0.994024
+final,Subgroup against the rest,income,Steps 1-3,394,0.990767,0.995086
+final,Subgroup against the rest,income,Steps 4-7,725,0.991387,0.995386
+final,Subgroup against the rest,income,Steps 8-10,81,0.983171,0.998654
+final,Subgroup against the rest,social_class,Upper or upper middle,258,0.995363,1.001
+final,Subgroup against the rest,social_class,Lower middle,512,0.995488,0.999368
+final,Subgroup against the rest,social_class,Working,170,0.98873,0.99658
+final,Subgroup against the rest,social_class,Lower,259,0.992582,0.998235
+final,Subgroup against the rest,residence,Urban,690,0.989881,0.993769
+final,Subgroup against the rest,residence,Rural,510,0.989881,0.993777
+final,Subgroup against the rest,area,National Capital Region,300,0.988444,0.993527
+final,Subgroup against the rest,area,Balance Luzon,300,0.990079,0.995123
+final,Subgroup against the rest,area,Visayas,300,0.992118,0.9972
+final,Subgroup against the rest,area,Mindanao,300,0.987552,0.992585
+final,Subgroup against the rest,religion,Catholic,932,0.989291,0.99484
+final,Subgroup against the rest,religion,Other Christian,135,0.990881,1.00052
+final,Subgroup against the rest,religion,Muslim,75,0.931001,0.947717
+final,Subgroup against the rest,religion,Other religion or none,54,0.95489,0.977644

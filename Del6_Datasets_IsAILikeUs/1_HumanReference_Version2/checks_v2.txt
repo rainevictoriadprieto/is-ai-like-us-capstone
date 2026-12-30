@@ -1,0 +1,60 @@
+Input SHA-256: 70b1d2e2f62ed68c0f10ddc41f3f25fce9b65bd8d767770ebc649eb9863b8fd7
+Version field in the file: 6-0-0 (2024-04-15); DOI field: doi.org/10.14281/18241.20
+
+PASS  1,200 rows, unique respondent numbers
+PASS  Philippines, 2019 only
+PASS  Fieldwork 3-9 December 2019
+PASS  All respondents 18 or older  [18-103]
+PASS  First-stage units: NCR 30, Balance Luzon 10, Visayas 5, Mindanao 6  [{'Balance Luzon': 10, 'Mindanao': 6, 'National Capital Region': 30, 'Visayas': 5}]
+PASS  120 sample spots of 10, each in one area and province
+PASS  Weights sum to 1,200  [1200.0000]
+PASS  Weighted area shares match the technical report  [largest difference 7.5e-11]
+PASS  541 Filipino-language and 382 Cebuano interviews
+PASS  Subgroup sizes match Table A2: sex  [{'Men': 600, 'Women': 600}]
+PASS  Subgroup sizes match Table A2: age_group  [{'30-44': 384, '45-59': 315, '18-29': 273, '60 and over': 228}]
+PASS  Subgroup sizes match Table A2: education  [{'Secondary': 525, 'Primary or less': 401, 'Post-secondary or tertiary': 274}]
+PASS  Subgroup sizes match Table A2: income  [{'Steps 4-7': 725, 'Steps 1-3': 394, 'Steps 8-10': 81}]
+PASS  Subgroup sizes match Table A2: social_class  [{'Lower middle': 512, 'Lower': 259, 'Upper or upper middle': 258, 'Working': 170}]
+PASS  Subgroup sizes match Table A2: residence  [{'Urban': 690, 'Rural': 510}]
+PASS  Subgroup sizes match Table A2: area  [{'National Capital Region': 300, 'Balance Luzon': 300, 'Visayas': 300, 'Mindanao': 300}]
+PASS  Subgroup sizes match Table A2: religion  [{'Catholic': 932, 'Other Christian': 135, 'Muslim': 75, 'Other religion or none': 54}]
+PASS  Income bands equal the WVS recode Q288R
+PASS  1,195 respondents with complete demographics
+PASS  Q8 codes valid
+PASS  Q12 codes valid
+PASS  Q14 codes valid
+PASS  Q15 codes valid
+PASS  Q16 codes valid
+PASS  Q17 codes valid
+PASS  Q29 codes valid  [4 non-substantive]
+PASS  Q33 codes valid  [0 non-substantive]
+PASS  Q34 codes valid  [0 non-substantive]
+PASS  Q37 codes valid  [0 non-substantive]
+PASS  Q38 codes valid  [0 non-substantive]
+PASS  Q40 codes valid  [0 non-substantive]
+PASS  Q42 codes valid  [4 non-substantive]
+PASS  Q45 codes valid  [0 non-substantive]
+PASS  Q46 codes valid  [1 non-substantive]
+PASS  Q57 codes valid  [3 non-substantive]
+PASS  Q69 codes valid  [0 non-substantive]
+PASS  Q106 codes valid  [0 non-substantive]
+PASS  Q108 codes valid  [0 non-substantive]
+PASS  Q150 codes valid  [1 non-substantive]
+PASS  Q154 codes valid  [0 non-substantive]
+PASS  Q155 codes valid  [0 non-substantive]
+PASS  Q158 codes valid  [1 non-substantive]
+PASS  Q164 codes valid  [1 non-substantive]
+PASS  Q169 codes valid  [7 non-substantive]
+PASS  Q182 codes valid  [0 non-substantive]
+PASS  Q184 codes valid  [0 non-substantive]
+PASS  Q209 codes valid  [0 non-substantive]
+PASS  Q254 codes valid  [1 non-substantive]
+PASS  29 items; dimensions agree with items.csv; every scored item has a dimension
+NOTE  Scored: 21 items in 16 primary units (drafts before the second rating: 23 in 18); units per dimension 4, 2, 2, 5, 3 (before: 4, 3, 2, 5, 4)
+NOTE  6 respondents are recorded with more than five child qualities; kept as recorded
+PASS  Autonomy index recomputes WVS Y003 for everyone
+PASS  Post-materialism index recomputes WVS Y002 for everyone
+PASS  Typicality matches a direct calculation, row 1
+PASS  Typicality matches a direct calculation, row 600
+PASS  Typicality matches a direct calculation, row 1200
+PASS  Every distribution sums to 1

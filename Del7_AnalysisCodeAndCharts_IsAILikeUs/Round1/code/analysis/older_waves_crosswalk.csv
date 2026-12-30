@@ -1,0 +1,88 @@
+﻿item,year,variable,use,reason,checked_in_philippine_questionnaire
+Q8,1996,V15,yes,same list of 11 qualities as 2019,yes
+Q8,2001,V15,no,"options differ: list of 10, without good manners",yes
+Q8,2012,V12,no,options differ: good manners replaced by self-expression,yes
+Q12,1996,V19,yes,same list of 11 qualities as 2019,yes
+Q12,2001,V19,no,"options differ: list of 10, without good manners",yes
+Q12,2012,V16,no,options differ: good manners replaced by self-expression,yes
+Q14,1996,V21,yes,same list of 11 qualities as 2019,yes
+Q14,2001,V21,no,"options differ: list of 10, without good manners",yes
+Q14,2012,V18,no,options differ: good manners replaced by self-expression,yes
+Q15,1996,V22,yes,same list of 11 qualities as 2019,yes
+Q15,2001,V22,no,"options differ: list of 10, without good manners",yes
+Q15,2012,V19,no,options differ: good manners replaced by self-expression,yes
+Q16,1996,V23,yes,same list of 11 qualities as 2019,yes
+Q16,2001,V23,no,"options differ: list of 10, without good manners",yes
+Q16,2012,V20,no,options differ: good manners replaced by self-expression,yes
+Q17,1996,V24,yes,same list of 11 qualities as 2019,yes
+Q17,2001,V24,no,"options differ: list of 10, without good manners",yes
+Q17,2012,V21,no,options differ: good manners replaced by self-expression,yes
+Q29,1996,V101,yes,same question; the strongest options read 'lubos na' in 1996 and 'talagang' in 2019 (same English),yes
+Q29,2001,V118,yes,same question and options,yes
+Q29,2012,V51,yes,same question and options,yes
+Q33,1996,V61,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q33,2001,V78,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q33,2012,V45,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q34,1996,V63,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q34,2001,V79,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q34,2012,V46,no,"options differ: agree, neither, disagree instead of five steps",yes
+Q37,1996,,no,not asked,yes
+Q37,2001,,no,not asked,yes
+Q37,2012,,no,not asked,yes
+Q38,1996,,no,not asked,yes
+Q38,2001,,no,not asked,yes
+Q38,2012,,no,not asked,yes
+Q40,1996,,no,not asked,yes
+Q40,2001,V100,yes,same question and options,yes
+Q40,2012,,no,not asked,yes
+Q42,1996,V124,yes,same question and options,yes
+Q42,2001,V140,yes,same question and options,yes
+Q42,2012,,no,not asked,yes
+Q45,1996,V114,yes,same question and options,yes
+Q45,2001,V130,yes,same question and options,yes
+Q45,2012,V69,yes,same question and options,yes
+Q46,1996,V10,yes,same question and options,yes
+Q46,2001,V11,yes,same question and options,yes
+Q46,2012,V10,yes,same question and options,yes
+Q57,1996,V27,yes,same question and options,yes
+Q57,2001,V25,yes,same question and options,yes
+Q57,2012,V24,yes,same question and options,yes
+Q69,1996,V141,yes,same question and options,yes
+Q69,2001,V152,yes,same question and options,yes
+Q69,2012,V113,yes,same question and options,yes
+Q106,1996,V125,no,wording differs: 'larger income differences as incentives' instead of 'greater incentives',yes
+Q106,2001,V141,no,wording differs: 'larger income differences as incentives' instead of 'greater incentives',yes
+Q106,2012,V96,no,wording differs: 'larger income differences as incentives' instead of 'greater incentives',yes
+Q108,1996,V127,yes,same question and options,yes
+Q108,2001,V143,yes,same question and options,yes
+Q108,2012,V98,yes,same question and options,yes
+Q150,1996,,no,not asked in this form,yes
+Q150,2001,,no,not asked,yes
+Q150,2012,,no,not asked,yes
+Q154,1996,V106,yes,same question and options,yes
+Q154,2001,V122,yes,same question and options,yes
+Q154,2012,V62,yes,same question and options,yes
+Q155,1996,V107,yes,same question and options,yes
+Q155,2001,V123,yes,same question and options,yes
+Q155,2012,V63,yes,same question and options,yes
+Q158,1996,,no,different question: whether science will help or harm,yes
+Q158,2001,,no,different question: whether science will help or harm,yes
+Q158,2012,V192,yes,same question and options,yes
+Q164,1996,V190,yes,same question and options,yes
+Q164,2001,V196,yes,same question and options,yes
+Q164,2012,V152,yes,same question and options,yes
+Q169,1996,,no,not asked,yes
+Q169,2001,,no,not asked,yes
+Q169,2012,V153,yes,same question and options,yes
+Q182,1996,V197,yes,same question and options,yes
+Q182,2001,V208,yes,same question and options,yes
+Q182,2012,V203,yes,same question and options,yes
+Q184,1996,V199,yes,same question and options,yes
+Q184,2001,V210,yes,same question and options,yes
+Q184,2012,V204,yes,same question and options,yes
+Q209,1996,V118,yes,same question and options,yes
+Q209,2001,V134,yes,same question and options,yes
+Q209,2012,V85,yes,same question and options,yes
+Q254,1996,V205,yes,same question and options,yes
+Q254,2001,V216,yes,same question and options,yes
+Q254,2012,V211,yes,same question and options,yes

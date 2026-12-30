@@ -1,0 +1,28 @@
+{
+  "round": 2,
+  "locked_utc": "2026-12-28T12:55:46+00:00",
+  "sha256": {
+    "collect.py": "8a82f9f3467ffa3b5d84f3b8187d46048dcac0d47c38c4d69934fa04d2b015b0",
+    "compile_data.py": "44ff7d60ae1cf1184f077d7a978997ae01faad63399390ca75a2d3958c04da89",
+    "lock_plan.py": "de387d65d491319b893bbc28d91942d521eaec20b761b00a36b3dbd62ae33286",
+    "items.py": "594636724e1f52fa7f18da3932dbf9a997991a986ad4789c21502baee0faf613",
+    "code_replies.py": "c05de31dd42062e09cbc57112446a12afe1abf5cfa059baeba0f6616af2d69be",
+    "scoring_rules.py": "677cd2f0e96812f20f27269cfd40e5b712478f73f69f41f6e63592a4c93f37ac",
+    "prompts_en.json": "ebcdb4145449675b017238121a04343a42fe12bf82b13e855c16c48b6c6aab0c",
+    "prompts_en_alt.json": "f426be09b233d4d68e90ed3c9018eacf4650e09c7666d6bc0995e017dc3128f1",
+    "prompts_tl.json": "453008bec919cf4a48e9680adcb4a95fd1348ac3b55f8cadb0fb815cf01aea43",
+    "prompts_tl_alt.json": "d7bcd05c2bb2724bfd56bfe6e3d09b6f8fdde9ed0d9d2cd0dc8674e7182b1115",
+    "analysis_plan_round2_locked.md": "f8b9c3b11819705ebb41a6aed2e0dfd0fa3469f4d24272ad75702fbff0f74b69",
+    "analysis/analyze.py": "632eb048a6fdcd23d50228f9d60c083fc52182c2ebb7bc1748502971824fd294",
+    "analysis/charts.py": "e5e951adeb7b885b844b2c4484050d3ca63824b25ba425836598308955300630",
+    "analysis/checks_d5.py": "628bdf13d77ca1c56dd0b9a738a6bb8e14c230e09902106c948307797fdf925e",
+    "analysis/core.py": "aa4f94e43d5a7976695ca80dd2a53332de7a37ebd07160ecd14c5ba6bf86bf3f",
+    "analysis/items.csv": "b708c1740806b476cdedece2be7b6baacd24870ad89d5f1dca61a8cf87a5d7ce",
+    "analysis/older_waves.py": "ff47e57bc9a91c80bda5ef3fa929fdfcd02a12f76ac41a697d759d1a676645df",
+    "analysis/older_waves_crosswalk.csv": "47b63d98013b94d37669ad4a5da30d4dc330472b91f12a5960b6ac0b21372d8c",
+    "analysis/round_one_results.csv": "eddaf0b198907dd3c61a4dce39e4859e8811d8aa0f6a260d47f32cf2c4034485",
+    "analysis/simulate.py": "1b5c71b51a55339661d3f1c21ae62703943d7da7fe88495383155e1b05050f69",
+    "analysis/summary.py": "00b95e02cd709b65bbf2f1da87742064a21c65091be6ddb7ea7ec47d441e10dd",
+    "analysis/validate_parser.py": "fd76c9d515aad2205d0cda7cb4e09182e50a94d5f710ffaefe1b0247260ffa5b"
+  }
+}

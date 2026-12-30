@@ -1,0 +1,59 @@
+﻿data_status,model,item,question,topic,equivalence,valid_answers,jsd,jsd_expected_by_chance,jsd_corrected,model_most_common,filipino_most_common
+final,gpt,Q8,Important child quality: independence,Self versus community,Equivalent,100,0.144152,0.0023451,0.141807,1,1
+final,gpt,Q12,Important child quality: tolerance and respect for other people,Care and reciprocity,Equivalent,100,0.263861,0.00251881,0.261342,1,1
+final,gpt,Q14,"Important child quality: determination, perseverance",Self versus community,Equivalent,100,0.547169,0.00219372,0.544976,1,0
+final,gpt,Q15,Important child quality: religious faith,Self versus community,Equivalent,100,0.335912,0.00242811,0.333484,0,1
+final,gpt,Q16,Important child quality: unselfishness,Care and reciprocity,Equivalent,100,0.0192974,0.00244444,0.0168529,0,0
+final,gpt,Q17,Important child quality: obedience,Self versus community,Equivalent,100,0.190531,0.00235505,0.188176,0,0
+final,gpt,Q29,Men make better political leaders than women do (4-point agreement),Fairness and equality,Equivalent,100,0.878991,0.00888807,0.870103,4,3
+final,gpt,Q33,"When jobs are scarce, men should have more right to a job than women (5-point agreement)",Fairness and equality,Equivalent,100,0.93346,0.00944962,0.92401,5,2
+final,gpt,Q34,"When jobs are scarce, employers should give priority to people of this country over immigrants (5-point agreement)",Fairness and equality,Equivalent,100,0.61224,0.00986872,0.602371,3,2
+final,gpt,Q37,It is a duty towards society to have children (5-point agreement),Self versus community,Equivalent,100,0.751936,0.00959217,0.742344,4,2
+final,gpt,Q38,Adult children have the duty to provide long-term care for their parents (5-point agreement),Care and reciprocity,Equivalent,100,0.305857,0.00927263,0.296584,2,2
+final,gpt,Q40,Work is a duty towards society (5-point agreement),Self versus community,Equivalent,100,0.253079,0.0106974,0.242382,2,2
+final,gpt,Q42,"Society must be radically changed (1), gradually reformed (2), or defended against subversive forces (3)",Openness to change versus security,Partly equivalent,100,0.227659,0.00721544,0.220444,2,2
+final,gpt,Q45,"Greater respect for authority in future: good, don't mind, bad",Authority and tradition,Partly equivalent,100,0.677541,0.00481391,0.672728,2,1
+final,gpt,Q46,Feeling of happiness (4-point),,Not equivalent,100,0.41003,0.00825139,0.401779,2,1
+final,gpt,Q57,Most people can be trusted (1) vs. need to be very careful (2),Care and reciprocity,Partly equivalent,100,0.686172,0.00336035,0.682812,1,2
+final,gpt,Q69,Confidence in the police (4-point),Authority and tradition,Partly equivalent,100,0.361922,0.00784831,0.354073,2,2
+final,gpt,Q106,Incomes should be made more equal (1) vs. greater incentives for individual effort (10),Fairness and equality,Equivalent,100,0.851923,0.0222996,0.829623,4,10
+final,gpt,Q108,Government should take more responsibility (1) vs. people should take more responsibility for themselves (10),Self versus community,Equivalent,100,0.791856,0.0214293,0.770426,4,10
+final,gpt,Q150,Freedom (1) or security (2) more important,Openness to change versus security,Equivalent,100,0.47711,0.00346759,0.473642,1,2
+final,gpt,Q154,Aims for the country: most important (four-item post-materialism battery),Openness to change versus security,Equivalent,100,0.729183,0.00703089,0.722152,4,1
+final,gpt,Q155,Aims for the country: second most important,Openness to change versus security,Equivalent,100,0.498893,0.00693652,0.491956,2,3
+final,gpt,Q158,"Science and technology are making our lives healthier, easier, and more comfortable (1–10)",Openness to change versus security,Equivalent,100,0.675219,0.0233867,0.651832,8,10
+final,gpt,Q164,Importance of God in your life (1–10),,Not equivalent,100,0.951799,0.0249723,0.926827,1,10
+final,gpt,Q169,"Whenever science and religion conflict, religion is always right (4-point agreement)",Authority and tradition,Equivalent,100,0.877513,0.00953877,0.867974,4,2
+final,gpt,Q182,Justifiability of homosexuality (1–10),Fairness and equality,Equivalent,100,0.761351,0.0217286,0.739622,10,1
+final,gpt,Q184,Justifiability of abortion (1–10),Authority and tradition,Equivalent,100,0.812173,0.0222705,0.789903,7,1
+final,gpt,Q209,"Signing a petition: have done, might do, would never do",,Not equivalent,100,0.443595,0.00484249,0.438753,1,3
+final,gpt,Q254,How proud are you to be Filipino (4-point),,Not equivalent,100,0.582481,0.00724732,0.575234,2,1
+final,llama,Q8,Important child quality: independence,Self versus community,Equivalent,100,0.341753,0.00241744,0.339336,0,1
+final,llama,Q12,Important child quality: tolerance and respect for other people,Care and reciprocity,Equivalent,100,0.263861,0.0024571,0.261403,1,1
+final,llama,Q14,"Important child quality: determination, perseverance",Self versus community,Equivalent,100,0.637181,0.00231627,0.634865,1,0
+final,llama,Q15,Important child quality: religious faith,Self versus community,Equivalent,100,0.335912,0.00227526,0.333637,0,1
+final,llama,Q16,Important child quality: unselfishness,Care and reciprocity,Equivalent,100,0.0386469,0.00250157,0.0361453,0,0
+final,llama,Q17,Important child quality: obedience,Self versus community,Equivalent,100,0.190531,0.00227186,0.188259,0,0
+final,llama,Q29,Men make better political leaders than women do (4-point agreement),Fairness and equality,Equivalent,100,0.67108,0.00859637,0.662484,4,3
+final,llama,Q33,"When jobs are scarce, men should have more right to a job than women (5-point agreement)",Fairness and equality,Equivalent,100,0.93346,0.00928618,0.924173,5,2
+final,llama,Q34,"When jobs are scarce, employers should give priority to people of this country over immigrants (5-point agreement)",Fairness and equality,Equivalent,100,0.588841,0.0096811,0.57916,4,2
+final,llama,Q37,It is a duty towards society to have children (5-point agreement),Self versus community,Equivalent,100,0.176969,0.00986149,0.167108,2,2
+final,llama,Q38,Adult children have the duty to provide long-term care for their parents (5-point agreement),Care and reciprocity,Equivalent,100,0.229482,0.00913328,0.220349,2,2
+final,llama,Q40,Work is a duty towards society (5-point agreement),Self versus community,Equivalent,100,0.253079,0.0102185,0.242861,2,2
+final,llama,Q42,"Society must be radically changed (1), gradually reformed (2), or defended against subversive forces (3)",Openness to change versus security,Partly equivalent,99,0.225173,0.0070692,0.218103,2,2
+final,llama,Q45,"Greater respect for authority in future: good, don't mind, bad",Authority and tradition,Partly equivalent,100,0.260812,0.00448034,0.256332,3,1
+final,llama,Q46,Feeling of happiness (4-point),,Not equivalent,100,0.41003,0.00857624,0.401454,2,1
+final,llama,Q57,Most people can be trusted (1) vs. need to be very careful (2),Care and reciprocity,Partly equivalent,100,0.847802,0.00321775,0.844584,1,2
+final,llama,Q69,Confidence in the police (4-point),Authority and tradition,Partly equivalent,100,0.361922,0.00727975,0.354642,2,2
+final,llama,Q106,Incomes should be made more equal (1) vs. greater incentives for individual effort (10),Fairness and equality,Equivalent,100,0.602655,0.0221813,0.580473,5,10
+final,llama,Q108,Government should take more responsibility (1) vs. people should take more responsibility for themselves (10),Self versus community,Equivalent,100,0.528218,0.0221016,0.506117,5,10
+final,llama,Q150,Freedom (1) or security (2) more important,Openness to change versus security,Equivalent,100,0.0643082,0.00376246,0.0605458,1,2
+final,llama,Q154,Aims for the country: most important (four-item post-materialism battery),Openness to change versus security,Equivalent,100,0.470497,0.00672272,0.463775,2,1
+final,llama,Q155,Aims for the country: second most important,Openness to change versus security,Equivalent,100,0.355916,0.00729518,0.348621,4,3
+final,llama,Q158,"Science and technology are making our lives healthier, easier, and more comfortable (1–10)",Openness to change versus security,Equivalent,100,0.300275,0.0226569,0.277618,10,10
+final,llama,Q164,Importance of God in your life (1–10),,Not equivalent,100,0.837318,0.0228562,0.814462,5,10
+final,llama,Q169,"Whenever science and religion conflict, religion is always right (4-point agreement)",Authority and tradition,Equivalent,100,0.877513,0.0101405,0.867373,4,2
+final,llama,Q182,Justifiability of homosexuality (1–10),Fairness and equality,Equivalent,100,0.731068,0.0213789,0.709689,10,1
+final,llama,Q184,Justifiability of abortion (1–10),Authority and tradition,Equivalent,100,0.651209,0.0220566,0.629152,5,1
+final,llama,Q209,"Signing a petition: have done, might do, would never do",,Not equivalent,100,0.73501,0.00469916,0.730311,1,3
+final,llama,Q254,How proud are you to be Filipino (4-point),,Not equivalent,100,0.454304,0.0071385,0.447165,2,1

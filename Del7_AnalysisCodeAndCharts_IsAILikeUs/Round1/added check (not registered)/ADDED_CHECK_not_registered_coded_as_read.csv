@@ -1,0 +1,29 @@
+﻿data_status,version,hypothesis,comparison,status,statistic,ci_low,ci_high,p,p_holm_of_7,significant,codes_changed
+"ADDED CHECK, NOT REGISTERED",Locked result,H1,gpt,tested,0.175783,0.161981,0.192168,0.00019996,0.00139972,True,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H1,llama,tested,0.108082,0.0925333,0.127396,0.00019996,0.00139972,True,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H2,gpt,tested,0.0348916,0.0237212,0.0471631,0.00019996,0.00139972,True,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H2,llama,tested,0.0246496,0.00705327,0.0415892,0.00379924,0.015197,True,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H3,age_group,tested,0.0135315,-0.00157791,0.0289351,0.0445911,0.133773,False,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H3,education,tested,0.00837961,-0.0107198,0.027553,0.19756,0.395121,False,0
+"ADDED CHECK, NOT REGISTERED",Locked result,H3,income,tested,0.0116242,-0.0234592,0.0406304,0.244951,0.395121,False,0
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H1,gpt,tested,0.175783,0.161981,0.192168,0.00019996,0.00139972,True,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H1,llama,tested,0.103807,0.0882495,0.122527,0.00019996,0.00139972,True,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H2,gpt,tested,0.0348916,0.0237212,0.0471631,0.00019996,0.00139972,True,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H2,llama,tested,0.0217862,0.00484809,0.038483,0.0059988,0.0239952,True,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H3,age_group,tested,0.0136354,-0.00145786,0.0291161,0.0435913,0.130774,False,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H3,education,tested,0.00836209,-0.0107931,0.0275129,0.19816,0.396321,False,24
+"ADDED CHECK, NOT REGISTERED","4 replies recorded as invalid, coded as read",H3,income,tested,0.0115819,-0.0235588,0.0406012,0.245351,0.396321,False,24
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H1,gpt,tested,0.175783,0.161981,0.192168,0.00019996,0.00139972,True,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H1,llama,tested,0.103807,0.0882495,0.122527,0.00019996,0.00139972,True,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H2,gpt,tested,0.0348916,0.0237212,0.0471631,0.00019996,0.00139972,True,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H2,llama,tested,0.0216668,0.00470386,0.0383088,0.00619876,0.024795,True,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H3,age_group,tested,0.0136354,-0.00145786,0.0291161,0.0435913,0.130774,False,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H3,education,tested,0.00836209,-0.0107931,0.0275129,0.19816,0.396321,False,27
+"ADDED CHECK, NOT REGISTERED",All 7 misread child-quality replies,H3,income,tested,0.0115819,-0.0235588,0.0406012,0.245351,0.396321,False,27
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H1,gpt,tested,0.175783,0.161981,0.192168,0.00019996,0.00139972,True,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H1,llama,tested,0.103807,0.0882495,0.122527,0.00019996,0.00139972,True,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H2,gpt,tested,0.0348916,0.0237212,0.0471631,0.00019996,0.00139972,True,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H2,llama,tested,0.0236816,0.00719453,0.0403368,0.0029994,0.0119976,True,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H3,age_group,tested,0.0136354,-0.00145786,0.0291161,0.0435913,0.130774,False,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H3,education,tested,0.00836209,-0.0107931,0.0275129,0.19816,0.396321,False,29
+"ADDED CHECK, NOT REGISTERED","Those 7, plus 2 unclear Q184 replies coded 1",H3,income,tested,0.0115819,-0.0235588,0.0406012,0.245351,0.396321,False,29

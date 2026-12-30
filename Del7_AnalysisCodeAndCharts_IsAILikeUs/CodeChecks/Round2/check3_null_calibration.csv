@@ -1,0 +1,3 @@
+test,case,datasets,rejection_rate_at_.05,rejection_rate_at_.007,"rejection_rate_at_.05, centred on mean","rejection_rate_at_.007, centred on mean",mean_p (.5 expected),p_below_.25,p_above_.75,mean_T (0 expected),sd_of_T,mean_bootstrap_se,mean_bootstrap_shift,se_over_sd
+h1,main,500,0.064,0.008,0.086,0.014,0.45872,0.276,0.182,0.00246,0.00519,0.00543,0.00154,1.04506
+h2,main,500,0.052,0.006,0.054,0.006,0.50978,0.24,0.274,-0.00013,0.00607,0.00588,0.0,0.96892

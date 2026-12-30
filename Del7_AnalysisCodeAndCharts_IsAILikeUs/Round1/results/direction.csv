@@ -1,0 +1,9 @@
+﻿data_status,model,indicator,axis,valid_conversations,model_mean,filipino_mean,filipino_sd,difference_in_sd,difference_low,difference_high
+final,gpt,Autonomy index,Traditional to secular-rational,30,1.93333,-0.146279,1.08781,1.91174,1.7837,2.04058
+final,gpt,Justifiability of abortion,Traditional to secular-rational,30,6.83333,3.02143,2.8596,1.33302,1.14702,1.53465
+final,gpt,Justifiability of homosexuality,Survival to self-expression,30,10,4.49741,2.96679,1.85473,1.7583,1.96401
+final,gpt,Post-materialism index,Survival to self-expression,30,3,1.78288,0.593964,2.04914,1.91834,2.19333
+final,llama,Autonomy index,Traditional to secular-rational,27,1,-0.146279,1.08781,1.05375,0.96208,1.15668
+final,llama,Justifiability of abortion,Traditional to secular-rational,30,5.23333,3.02143,2.8596,0.773502,0.587038,0.988477
+final,llama,Justifiability of homosexuality,Survival to self-expression,30,10,4.49741,2.96679,1.85473,1.7583,1.96401
+final,llama,Post-materialism index,Survival to self-expression,30,2.96667,1.78288,0.593964,1.99302,1.81714,2.16601

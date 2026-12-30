@@ -1,0 +1,9 @@
+test,case,datasets,rejection_rate_at_.05,rejection_rate_at_.007,"rejection_rate_at_.05, centred on mean","rejection_rate_at_.007, centred on mean",mean_p (.5 expected),p_below_.25,p_above_.75,mean_T (0 expected),sd_of_T,mean_bootstrap_se,mean_bootstrap_shift,se_over_sd
+h1,main,500,0.052,0.006,0.062,0.008,0.48883,0.3,0.262,0.00211,0.00842,0.00821,0.00153,0.97488
+h2,main,500,0.054,0.008,0.056,0.008,0.49618,0.244,0.23,5e-05,0.01061,0.0106,0.0,0.99853
+h3 age_group,labels permuted across the whole sample,500,0.018,0.0,0.02,0.0,0.5107,0.208,0.22,2e-05,0.0028,0.00337,0.00015,1.20612
+h3 age_group,labels permuted within areas,500,0.014,0.002,0.014,0.004,0.53998,0.176,0.27,-0.00031,0.00283,0.00344,0.00015,1.21347
+h3 education,labels permuted across the whole sample,500,0.038,0.004,0.026,0.004,0.46254,0.268,0.176,0.00013,0.00251,0.00296,-0.00026,1.18131
+h3 education,labels permuted within areas,500,0.05,0.008,0.04,0.006,0.44068,0.294,0.168,0.00055,0.00287,0.00328,-0.00016,1.14493
+h3 income,labels permuted across the whole sample,500,0.094,0.012,0.024,0.002,0.36207,0.384,0.092,2e-05,0.00385,0.00483,-0.0022,1.25319
+h3 income,labels permuted within areas,500,0.082,0.008,0.022,0.0,0.35934,0.408,0.094,3e-05,0.00405,0.00487,-0.00218,1.20232

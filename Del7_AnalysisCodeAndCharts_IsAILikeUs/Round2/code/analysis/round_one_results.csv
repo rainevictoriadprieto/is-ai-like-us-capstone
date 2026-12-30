@@ -1,0 +1,22 @@
+﻿measure,comparison,value,low,high,p_holm
+H1,gpt,0.175783,0.161981,0.192168,0.00139972
+H1,llama,0.108082,0.0925333,0.127396,0.00139972
+H2,gpt,0.0348916,0.0237212,0.0471631,0.00139972
+H2,llama,0.0246496,0.00705327,0.0415892,0.015197
+H3,age_group,0.0135315,-0.00157791,0.0289351,0.133773
+H3,education,0.00837961,-0.0107198,0.027553,0.395121
+H3,income,0.0116242,-0.0234592,0.0406304,0.395121
+"typicality, English",gpt,0.313135,0.302471,0.322677,
+"typicality, English",llama,0.380836,0.364365,0.395696,
+"typicality, Tagalog",gpt,0.348026,,,
+"typicality, Tagalog",llama,0.405485,,,
+topic gap: Care and reciprocity,gpt,0.0962867,0.069556,0.116133,
+topic gap: Self versus community,gpt,-0.10531,-0.13181,-0.0827268,
+topic gap: Openness to change versus security,gpt,-0.114782,-0.142339,-0.0909095,
+topic gap: Fairness and equality,gpt,-0.257306,-0.278379,-0.237524,
+topic gap: Authority and tradition,gpt,-0.391283,-0.430519,-0.356858,
+topic gap: Care and reciprocity,llama,0.00141202,-0.0724608,0.0639638,
+topic gap: Self versus community,llama,-0.00786124,-0.0402665,0.0206744,
+topic gap: Openness to change versus security,llama,-0.0454965,-0.0711702,-0.0233442,
+topic gap: Fairness and equality,llama,-0.175273,-0.201435,-0.150046,
+topic gap: Authority and tradition,llama,-0.335611,-0.379899,-0.297186,

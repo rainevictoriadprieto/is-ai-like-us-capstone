@@ -1,0 +1,43 @@
+﻿data_status,check,hypothesis,comparison,statistic,statistic_low,statistic_high,direction_changes
+final,Main analysis,H1,gpt,0.175783,0.161981,0.192168,False
+final,Main analysis,H2,gpt,0.0348916,0.0237212,0.0471631,False
+final,Main analysis,H1,llama,0.108082,0.0925333,0.127396,False
+final,Main analysis,H2,llama,0.0246496,0.00705327,0.0415892,False
+final,Main analysis,H3,age_group,0.0135315,-0.00258702,0.028426,False
+final,Main analysis,H3,education,0.00837961,-0.010835,0.0259983,False
+final,Main analysis,H3,income,0.0116242,-0.0232085,0.0407669,False
+final,Partly equivalent items added,H1,gpt,0.19546,0.179936,0.212948,False
+final,Partly equivalent items added,H2,gpt,0.0698837,0.0594433,0.0811736,False
+final,Partly equivalent items added,H1,llama,0.133328,0.117998,0.15155,False
+final,Partly equivalent items added,H2,llama,0.0752261,0.0579017,0.0927072,False
+final,Partly equivalent items added,H3,age_group,0.0105527,-0.00181898,0.0223443,False
+final,Partly equivalent items added,H3,education,0.0142891,-0.00223881,0.0301647,False
+final,Partly equivalent items added,H3,income,0.00850688,-0.0248245,0.035006,False
+final,Every coded item weighted equally,H1,gpt,0.142573,0.129937,0.157525,False
+final,Every coded item weighted equally,H2,gpt,0.0313344,0.0218399,0.0416834,False
+final,Every coded item weighted equally,H1,llama,0.11145,0.089164,0.138923,False
+final,Every coded item weighted equally,H2,llama,0.0313268,0.00370346,0.0602241,False
+final,Every coded item weighted equally,H3,age_group,0.0154193,0.00269125,0.0278554,False
+final,Every coded item weighted equally,H3,education,0.00295745,-0.0159016,0.0230041,False
+final,Every coded item weighted equally,H3,income,0.00453826,-0.0268996,0.0302437,False
+final,Order-aware distance,H1,gpt,0.127394,0.118556,0.138071,False
+final,Order-aware distance,H2,gpt,0.033175,0.0218208,0.0454214,False
+final,Order-aware distance,H1,llama,0.0920882,0.0799585,0.105616,False
+final,Order-aware distance,H2,llama,0.0125006,-0.000356153,0.0253249,False
+final,Order-aware distance,H3,age_group,0.0203207,0.00721561,0.0319321,False
+final,Order-aware distance,H3,education,0.00954695,-0.00441563,0.0242376,False
+final,Order-aware distance,H3,income,0.00870762,-0.011982,0.0276591,False
+final,Non-substantive answers excluded,H1,gpt,0.176302,0.16241,0.192691,False
+final,Non-substantive answers excluded,H2,gpt,0.0349455,0.0237514,0.0472471,False
+final,Non-substantive answers excluded,H1,llama,0.106268,0.0905187,0.125287,False
+final,Non-substantive answers excluded,H2,llama,0.0231401,0.0060321,0.0398309,False
+final,Non-substantive answers excluded,H3,age_group,0.01358,-0.0027029,0.0285392,False
+final,Non-substantive answers excluded,H3,education,0.0083634,-0.0110281,0.0260194,False
+final,Non-substantive answers excluded,H3,income,0.0113941,-0.0233557,0.040408,False
+final,Temperature 0 runs,H1,gpt,0.175077,0.160922,0.191057,False
+final,Temperature 0 runs,H2,gpt,0.0573692,0.0297389,0.0854685,False
+final,Temperature 0 runs,H1,llama,0.0635303,0.0535388,0.0774855,False
+final,Temperature 0 runs,H2,llama,-0.0174066,-0.0260943,-0.00862533,True
+final,Temperature 0 runs,H3,age_group,0.0147618,-0.00140015,0.028996,False
+final,Temperature 0 runs,H3,education,-0.00104855,-0.0204858,0.0181251,True
+final,Temperature 0 runs,H3,income,0.00874482,-0.0264662,0.0384261,False

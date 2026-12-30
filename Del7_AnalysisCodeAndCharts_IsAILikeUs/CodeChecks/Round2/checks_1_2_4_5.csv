@@ -1,0 +1,15 @@
+check,result,detail
+1 First-stage units per area,PASS,"{""National Capital Region"": 30, ""Balance Luzon"": 10, ""Mindanao"": 6, ""Visayas"": 5}"
+1 Replicate weights average to the survey weights,PASS,largest relative difference 0.0108
+1 Replicates reproduce the full-sample shares on average,PASS,largest difference in any answer share 0.00056
+"2 Appendix C figures (.85, .03, .48)",PASS,"0.848, 0.027, 0.474"
+2 Small dataset worked by hand,PASS,"leave-one-out shares 3/7, 3/7, 2/6, 0"
+2 Leave-one-out scores in a replicate match plain loops,PASS,"three respondents, difference below 1e-9"
+2 One Filipino replicate serves both sides of a statistic,PASS,replicate rebuilt step by step gives the same H1 value
+2 Holm adjustment,PASS,worked by hand; two tests entered as 1
+2 Filling in missing tests never raises an adjusted p,PASS,"5,000 random sets of p-values"
+"4 Number of subsamples, age_group",PASS,"100: +0.0021 (redraw SD 0.0001); 200: +0.0021 (redraw SD 0.0001); 400: +0.0021 (redraw SD 0.0000); 5,000: +0.0021"
+"4 Number of subsamples, education",PASS,"100: +0.0009 (redraw SD 0.0002); 200: +0.0009 (redraw SD 0.0001); 400: +0.0009 (redraw SD 0.0001); 5,000: +0.0008"
+"4 Number of subsamples, income",PASS,"100: +0.0004 (redraw SD 0.0004); 200: +0.0003 (redraw SD 0.0002); 400: +0.0004 (redraw SD 0.0002); 5,000: +0.0005"
+"5 Bias correction, groups of 30 and 1,119",PASS,"average divergence 0.0377 before, +0.00112 after (standard error 0.00060)"
+"5 Bias correction, groups of 81 and 1,119",PASS,"average divergence 0.0129 before, -0.00027 after (standard error 0.00024)"

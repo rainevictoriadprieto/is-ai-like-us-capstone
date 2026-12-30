@@ -1,0 +1,197 @@
+variable,group,group_n,measure,mean_vs_all_filipinos,sd_vs_all_filipinos,p10,median,p90,mean_vs_own_group,sd_vs_own_group
+National,All respondents,1200,All primary units,0.4889,0.0481,0.4241,0.492,0.5484,0.4889,0.0481
+National,All respondents,1200,Primary plus partly equivalent items,0.5364,0.0453,0.4746,0.5398,0.592,0.5364,0.0453
+National,All respondents,1200,Self versus community,0.5391,0.0834,0.4274,0.5552,0.6365,0.5391,0.0834
+National,All respondents,1200,Authority and tradition,0.4957,0.1488,0.324,0.5378,0.6568,0.4957,0.1488
+National,All respondents,1200,Care and reciprocity,0.6457,0.1025,0.5021,0.6678,0.7491,0.6457,0.1025
+National,All respondents,1200,Fairness and equality,0.4217,0.0635,0.3365,0.4261,0.5006,0.4217,0.0635
+National,All respondents,1200,Openness to change versus security,0.5024,0.0664,0.4084,0.5078,0.5825,0.5024,0.0664
+sex,Women,600,All primary units,0.4872,0.0487,0.4233,0.4905,0.547,0.4863,0.0486
+sex,Women,600,Primary plus partly equivalent items,0.5342,0.0452,0.4726,0.5372,0.5883,0.5331,0.0448
+sex,Women,600,Self versus community,0.5394,0.0837,0.4274,0.5556,0.6369,0.54,0.0856
+sex,Women,600,Authority and tradition,0.4911,0.1517,0.2951,0.4183,0.6568,0.4883,0.1483
+sex,Women,600,Care and reciprocity,0.6468,0.1046,0.5021,0.6678,0.7491,0.647,0.1071
+sex,Women,600,Fairness and equality,0.4174,0.0643,0.3297,0.4213,0.4976,0.4153,0.0637
+sex,Women,600,Openness to change versus security,0.5044,0.067,0.4084,0.5084,0.5827,0.5052,0.071
+sex,Men,600,All primary units,0.4906,0.0475,0.4252,0.4923,0.5499,0.4919,0.0489
+sex,Men,600,Primary plus partly equivalent items,0.5386,0.0452,0.4772,0.5417,0.593,0.5401,0.0466
+sex,Men,600,Self versus community,0.5387,0.0831,0.4265,0.5524,0.6345,0.5393,0.0832
+sex,Men,600,Authority and tradition,0.5003,0.1457,0.3283,0.5378,0.6568,0.5024,0.1495
+sex,Men,600,Care and reciprocity,0.6446,0.1004,0.5021,0.6678,0.7491,0.6445,0.0986
+sex,Men,600,Fairness and equality,0.4259,0.0624,0.3458,0.4285,0.5015,0.429,0.0655
+sex,Men,600,Openness to change versus security,0.5004,0.0659,0.4066,0.5059,0.5821,0.4996,0.0631
+age_group,18-29,273,All primary units,0.487,0.0456,0.4241,0.4904,0.542,0.4871,0.0444
+age_group,18-29,273,Primary plus partly equivalent items,0.5322,0.0439,0.4774,0.5298,0.5866,0.5316,0.0425
+age_group,18-29,273,Self versus community,0.5371,0.0847,0.4274,0.5559,0.6378,0.5357,0.0839
+age_group,18-29,273,Authority and tradition,0.4994,0.1472,0.3253,0.5378,0.6568,0.503,0.1533
+age_group,18-29,273,Care and reciprocity,0.6459,0.0991,0.503,0.6678,0.7491,0.6468,0.0992
+age_group,18-29,273,Fairness and equality,0.4226,0.0609,0.3458,0.4241,0.5006,0.423,0.0628
+age_group,18-29,273,Openness to change versus security,0.4949,0.0632,0.401,0.4978,0.5786,0.4935,0.0533
+age_group,30-44,384,All primary units,0.489,0.0475,0.4199,0.4929,0.5481,0.4889,0.0477
+age_group,30-44,384,Primary plus partly equivalent items,0.5382,0.0445,0.476,0.5423,0.5926,0.539,0.0449
+age_group,30-44,384,Self versus community,0.5386,0.0827,0.4282,0.5502,0.6316,0.5379,0.0829
+age_group,30-44,384,Authority and tradition,0.4878,0.1469,0.3258,0.4147,0.6568,0.4833,0.1393
+age_group,30-44,384,Care and reciprocity,0.6479,0.1019,0.5021,0.6678,0.7491,0.6485,0.1049
+age_group,30-44,384,Fairness and equality,0.422,0.064,0.3349,0.4237,0.5057,0.4219,0.0629
+age_group,30-44,384,Openness to change versus security,0.5053,0.0628,0.4136,0.5016,0.5821,0.5076,0.065
+age_group,45-59,315,All primary units,0.4893,0.0497,0.4285,0.4935,0.55,0.4891,0.051
+age_group,45-59,315,Primary plus partly equivalent items,0.5374,0.047,0.4726,0.5423,0.592,0.5376,0.0484
+age_group,45-59,315,Self versus community,0.5437,0.079,0.4487,0.5566,0.6339,0.5463,0.084
+age_group,45-59,315,Authority and tradition,0.4996,0.1471,0.3258,0.5378,0.6565,0.5023,0.1502
+age_group,45-59,315,Care and reciprocity,0.643,0.1088,0.4813,0.6678,0.7491,0.6414,0.1096
+age_group,45-59,315,Fairness and equality,0.4197,0.0643,0.3365,0.4273,0.4948,0.4179,0.0651
+age_group,45-59,315,Openness to change versus security,0.5013,0.0693,0.4094,0.5108,0.5935,0.4996,0.075
+age_group,60 and over,228,All primary units,0.4904,0.0498,0.4248,0.4895,0.5568,0.4913,0.0517
+age_group,60 and over,228,Primary plus partly equivalent items,0.5368,0.0454,0.4769,0.5409,0.5939,0.5372,0.0466
+age_group,60 and over,228,Self versus community,0.5355,0.0889,0.3925,0.5521,0.6376,0.5325,0.0862
+age_group,60 and over,228,Authority and tradition,0.499,0.1553,0.2727,0.5378,0.6568,0.4974,0.162
+age_group,60 and over,228,Care and reciprocity,0.6455,0.0981,0.5021,0.6678,0.7491,0.6452,0.099
+age_group,60 and over,228,Fairness and equality,0.4228,0.0643,0.3261,0.4336,0.5015,0.4259,0.0686
+age_group,60 and over,228,Openness to change versus security,0.5075,0.0709,0.4056,0.513,0.5964,0.5107,0.0803
+education,Primary or less,401,All primary units,0.4854,0.0475,0.4205,0.4887,0.5467,0.4859,0.0466
+education,Primary or less,401,Primary plus partly equivalent items,0.5307,0.0454,0.4678,0.5348,0.5866,0.5301,0.0441
+education,Primary or less,401,Self versus community,0.5335,0.0854,0.4193,0.5483,0.6365,0.5312,0.0798
+education,Primary or less,401,Authority and tradition,0.4901,0.1525,0.2882,0.5378,0.6565,0.4876,0.1488
+education,Primary or less,401,Care and reciprocity,0.6405,0.1034,0.5021,0.6678,0.7491,0.6385,0.0976
+education,Primary or less,401,Fairness and equality,0.424,0.0607,0.3456,0.4298,0.498,0.4288,0.0636
+education,Primary or less,401,Openness to change versus security,0.4938,0.0724,0.3939,0.5006,0.5935,0.4945,0.0631
+education,Secondary,525,All primary units,0.4922,0.0476,0.4273,0.4964,0.553,0.4938,0.0494
+education,Secondary,525,Primary plus partly equivalent items,0.5399,0.0447,0.4827,0.5418,0.5973,0.5415,0.0461
+education,Secondary,525,Self versus community,0.5452,0.0804,0.4377,0.5601,0.6378,0.548,0.0858
+education,Secondary,525,Authority and tradition,0.4937,0.1452,0.3283,0.4183,0.6568,0.4924,0.1438
+education,Secondary,525,Care and reciprocity,0.6503,0.0995,0.5021,0.6678,0.7491,0.6522,0.1041
+education,Secondary,525,Fairness and equality,0.4236,0.0639,0.3408,0.4264,0.5018,0.4245,0.0662
+education,Secondary,525,Openness to change versus security,0.5065,0.0635,0.4127,0.511,0.5821,0.509,0.0699
+education,Post-secondary or tertiary,274,All primary units,0.4882,0.05,0.4214,0.4905,0.5526,0.4902,0.0496
+education,Post-secondary or tertiary,274,Primary plus partly equivalent items,0.5391,0.0452,0.4779,0.5434,0.5934,0.5433,0.0465
+education,Post-secondary or tertiary,274,Self versus community,0.5358,0.0853,0.4181,0.5483,0.6315,0.5341,0.0854
+education,Post-secondary or tertiary,274,Authority and tradition,0.5101,0.1487,0.3301,0.5384,0.6569,0.5177,0.1618
+education,Post-secondary or tertiary,274,Care and reciprocity,0.6451,0.1069,0.4821,0.6681,0.7492,0.6428,0.1088
+education,Post-secondary or tertiary,274,Fairness and equality,0.4133,0.0667,0.3238,0.4154,0.4954,0.417,0.0605
+education,Post-secondary or tertiary,274,Openness to change versus security,0.5091,0.0594,0.4305,0.5123,0.5821,0.5139,0.0752
+income,Steps 1-3,394,All primary units,0.4878,0.0479,0.4199,0.4908,0.5479,0.4889,0.0495
+income,Steps 1-3,394,Primary plus partly equivalent items,0.5347,0.0464,0.4714,0.539,0.5917,0.5352,0.0474
+income,Steps 1-3,394,Self versus community,0.5373,0.0827,0.4256,0.5521,0.6345,0.5383,0.0817
+income,Steps 1-3,394,Authority and tradition,0.489,0.1494,0.2882,0.5378,0.6565,0.4882,0.1481
+income,Steps 1-3,394,Care and reciprocity,0.6517,0.0957,0.5027,0.6678,0.7491,0.6549,0.1005
+income,Steps 1-3,394,Fairness and equality,0.4242,0.0672,0.3347,0.4279,0.5131,0.4282,0.0721
+income,Steps 1-3,394,Openness to change versus security,0.4945,0.069,0.3983,0.5016,0.579,0.4913,0.0616
+income,Steps 4-7,725,All primary units,0.4893,0.0485,0.4237,0.4943,0.5505,0.49,0.0484
+income,Steps 4-7,725,Primary plus partly equivalent items,0.5372,0.0446,0.4765,0.5412,0.5916,0.538,0.0447
+income,Steps 4-7,725,Self versus community,0.5385,0.0849,0.4265,0.5532,0.6376,0.5384,0.085
+income,Steps 4-7,725,Authority and tradition,0.5017,0.1483,0.3313,0.5378,0.6568,0.5057,0.1521
+income,Steps 4-7,725,Care and reciprocity,0.6431,0.1064,0.5021,0.6678,0.7491,0.6418,0.1039
+income,Steps 4-7,725,Fairness and equality,0.4204,0.0618,0.3365,0.4245,0.4976,0.4209,0.0621
+income,Steps 4-7,725,Openness to change versus security,0.5059,0.064,0.4133,0.5086,0.5826,0.5079,0.0683
+income,Steps 8-10,81,All primary units,0.4918,0.0455,0.4371,0.4836,0.5452,0.4921,0.0523
+income,Steps 8-10,81,Primary plus partly equivalent items,0.5383,0.0446,0.4772,0.536,0.5974,0.5381,0.0492
+income,Steps 8-10,81,Self versus community,0.5536,0.0724,0.4615,0.5707,0.6309,0.5565,0.0942
+income,Steps 8-10,81,Authority and tradition,0.4771,0.1468,0.2951,0.4066,0.6569,0.4668,0.1371
+income,Steps 8-10,81,Care and reciprocity,0.6365,0.1006,0.5027,0.6431,0.7491,0.6375,0.1083
+income,Steps 8-10,81,Fairness and equality,0.4192,0.0577,0.3417,0.4259,0.4939,0.4153,0.0664
+income,Steps 8-10,81,Openness to change versus security,0.5129,0.0696,0.4066,0.513,0.6001,0.5199,0.083
+social_class,Upper or upper middle,258,All primary units,0.485,0.0485,0.4214,0.4831,0.5487,0.4823,0.0456
+social_class,Upper or upper middle,258,Primary plus partly equivalent items,0.5336,0.0451,0.476,0.5318,0.592,0.5314,0.0438
+social_class,Upper or upper middle,258,Self versus community,0.5296,0.0802,0.4367,0.5315,0.628,0.5248,0.0722
+social_class,Upper or upper middle,258,Authority and tradition,0.5011,0.147,0.3311,0.5378,0.6569,0.5019,0.1518
+social_class,Upper or upper middle,258,Care and reciprocity,0.6422,0.1087,0.4821,0.6678,0.7492,0.6388,0.1069
+social_class,Upper or upper middle,258,Fairness and equality,0.4179,0.0638,0.3365,0.4249,0.4946,0.4152,0.0592
+social_class,Upper or upper middle,258,Openness to change versus security,0.5018,0.0661,0.4094,0.5048,0.5821,0.5005,0.0648
+social_class,Lower middle,512,All primary units,0.4931,0.049,0.4283,0.4974,0.553,0.4952,0.0515
+social_class,Lower middle,512,Primary plus partly equivalent items,0.5404,0.045,0.4797,0.544,0.5968,0.5424,0.0471
+social_class,Lower middle,512,Self versus community,0.541,0.086,0.4231,0.5607,0.6344,0.5412,0.0878
+social_class,Lower middle,512,Authority and tradition,0.5092,0.1461,0.3311,0.5383,0.6568,0.5166,0.1575
+social_class,Lower middle,512,Care and reciprocity,0.6445,0.1003,0.5021,0.6678,0.7491,0.6438,0.1002
+social_class,Lower middle,512,Fairness and equality,0.4246,0.061,0.3427,0.4298,0.4985,0.4258,0.0645
+social_class,Lower middle,512,Openness to change versus security,0.5066,0.065,0.4105,0.5124,0.5935,0.509,0.0709
+social_class,Working,170,All primary units,0.4812,0.0499,0.4153,0.4835,0.5407,0.4781,0.0482
+social_class,Working,170,Primary plus partly equivalent items,0.5282,0.0485,0.4544,0.5342,0.5855,0.5246,0.0463
+social_class,Working,170,Self versus community,0.5398,0.0866,0.4172,0.5584,0.6407,0.5409,0.0929
+social_class,Working,170,Authority and tradition,0.465,0.1583,0.2714,0.4089,0.6565,0.4498,0.1425
+social_class,Working,170,Care and reciprocity,0.6307,0.1111,0.4813,0.6678,0.7491,0.624,0.0962
+social_class,Working,170,Fairness and equality,0.4165,0.0666,0.3238,0.4106,0.5073,0.4125,0.0653
+social_class,Working,170,Openness to change versus security,0.5003,0.0645,0.3987,0.5085,0.5786,0.503,0.0703
+social_class,Lower,259,All primary units,0.4903,0.0442,0.431,0.4929,0.5461,0.4917,0.0464
+social_class,Lower,259,Primary plus partly equivalent items,0.5373,0.0428,0.4742,0.5432,0.5881,0.5384,0.0441
+social_class,Lower,259,Self versus community,0.544,0.0788,0.4425,0.5556,0.6371,0.5461,0.0839
+social_class,Lower,259,Authority and tradition,0.4861,0.1445,0.2882,0.4186,0.6568,0.4845,0.1384
+social_class,Lower,259,Care and reciprocity,0.6612,0.0923,0.5274,0.6681,0.7491,0.6699,0.1066
+social_class,Lower,259,Fairness and equality,0.4234,0.0652,0.3358,0.4276,0.5018,0.4242,0.0678
+social_class,Lower,259,Openness to change versus security,0.4972,0.07,0.4057,0.5001,0.5935,0.4959,0.0659
+residence,Urban,690,All primary units,0.4873,0.0484,0.4233,0.49,0.5454,0.4875,0.049
+residence,Urban,690,Primary plus partly equivalent items,0.5344,0.0449,0.4746,0.536,0.5897,0.5345,0.0451
+residence,Urban,690,Self versus community,0.5388,0.0827,0.4393,0.5533,0.6341,0.5396,0.0868
+residence,Urban,690,Authority and tradition,0.4868,0.1462,0.3298,0.4146,0.6569,0.4844,0.1396
+residence,Urban,690,Care and reciprocity,0.644,0.1059,0.4823,0.6678,0.7492,0.6428,0.1048
+residence,Urban,690,Fairness and equality,0.4191,0.0634,0.3365,0.4225,0.4979,0.4192,0.0634
+residence,Urban,690,Openness to change versus security,0.5049,0.0634,0.4105,0.5084,0.5821,0.5069,0.0689
+residence,Rural,510,All primary units,0.4906,0.0479,0.4249,0.4937,0.5499,0.493,0.0493
+residence,Rural,510,Primary plus partly equivalent items,0.5384,0.0456,0.4753,0.5428,0.5939,0.5409,0.0468
+residence,Rural,510,Self versus community,0.5393,0.0842,0.4222,0.5552,0.6372,0.5411,0.0834
+residence,Rural,510,Authority and tradition,0.5046,0.1508,0.2951,0.5378,0.6565,0.5118,0.1567
+residence,Rural,510,Care and reciprocity,0.6474,0.099,0.5027,0.6678,0.7491,0.6485,0.1001
+residence,Rural,510,Fairness and equality,0.4243,0.0635,0.3387,0.43,0.5015,0.4274,0.0668
+residence,Rural,510,Openness to change versus security,0.4998,0.0693,0.4019,0.5056,0.5935,0.4998,0.0666
+area,National Capital Region,300,All primary units,0.4898,0.0455,0.4305,0.4907,0.5445,0.4948,0.045
+area,National Capital Region,300,Primary plus partly equivalent items,0.5395,0.0423,0.4819,0.5427,0.5898,0.5474,0.0431
+area,National Capital Region,300,Self versus community,0.5346,0.0776,0.4377,0.5391,0.6286,0.5375,0.0719
+area,National Capital Region,300,Authority and tradition,0.5186,0.1426,0.3365,0.5385,0.6569,0.5335,0.1625
+area,National Capital Region,300,Care and reciprocity,0.6406,0.1071,0.4825,0.6683,0.7492,0.6376,0.1026
+area,National Capital Region,300,Fairness and equality,0.4151,0.0591,0.3349,0.4189,0.4882,0.4198,0.056
+area,National Capital Region,300,Openness to change versus security,0.5108,0.063,0.4213,0.5127,0.5827,0.5176,0.0784
+area,Balance Luzon,300,All primary units,0.4951,0.0475,0.4322,0.4986,0.5541,0.4993,0.05
+area,Balance Luzon,300,Primary plus partly equivalent items,0.5427,0.0445,0.4846,0.5451,0.5976,0.5467,0.0465
+area,Balance Luzon,300,Self versus community,0.5374,0.0859,0.4172,0.5556,0.6372,0.5375,0.0844
+area,Balance Luzon,300,Authority and tradition,0.5156,0.1441,0.3349,0.5378,0.6565,0.5275,0.1566
+area,Balance Luzon,300,Care and reciprocity,0.6446,0.0993,0.5021,0.6678,0.7489,0.6439,0.0958
+area,Balance Luzon,300,Fairness and equality,0.4285,0.0642,0.3458,0.434,0.5105,0.4333,0.0695
+area,Balance Luzon,300,Openness to change versus security,0.5106,0.0652,0.4086,0.5187,0.5935,0.516,0.0785
+area,Visayas,300,All primary units,0.4822,0.0467,0.4199,0.4857,0.5448,0.4803,0.0465
+area,Visayas,300,Primary plus partly equivalent items,0.5295,0.0425,0.476,0.5304,0.5853,0.5278,0.0415
+area,Visayas,300,Self versus community,0.5446,0.0801,0.4394,0.5601,0.6344,0.5476,0.0917
+area,Visayas,300,Authority and tradition,0.4672,0.1568,0.2727,0.4089,0.6569,0.4547,0.1368
+area,Visayas,300,Care and reciprocity,0.6461,0.1114,0.4823,0.6682,0.7492,0.6464,0.1175
+area,Visayas,300,Fairness and equality,0.4153,0.0632,0.3391,0.4146,0.498,0.4131,0.0611
+area,Visayas,300,Openness to change versus security,0.4917,0.0657,0.4055,0.4976,0.5786,0.4906,0.0526
+area,Mindanao,300,All primary units,0.4818,0.0503,0.4123,0.4858,0.5409,0.4824,0.0491
+area,Mindanao,300,Primary plus partly equivalent items,0.5277,0.0486,0.4614,0.5335,0.587,0.5274,0.0469
+area,Mindanao,300,Self versus community,0.5404,0.0844,0.4303,0.5564,0.6376,0.5414,0.0862
+area,Mindanao,300,Authority and tradition,0.4663,0.1457,0.2725,0.4146,0.6568,0.4571,0.1252
+area,Mindanao,300,Care and reciprocity,0.6505,0.098,0.5274,0.6681,0.7491,0.6557,0.1049
+area,Mindanao,300,Fairness and equality,0.4176,0.0636,0.333,0.4237,0.4948,0.424,0.0683
+area,Mindanao,300,Openness to change versus security,0.4899,0.0684,0.3909,0.4978,0.5788,0.487,0.053
+religion,Catholic,932,All primary units,0.4886,0.0493,0.4227,0.4909,0.5499,0.4885,0.0494
+religion,Catholic,932,Primary plus partly equivalent items,0.5362,0.0462,0.4742,0.5389,0.5927,0.5361,0.0461
+religion,Catholic,932,Self versus community,0.5392,0.083,0.4274,0.5558,0.6344,0.5391,0.0843
+religion,Catholic,932,Authority and tradition,0.4966,0.1484,0.3258,0.4186,0.6568,0.4977,0.149
+religion,Catholic,932,Care and reciprocity,0.6476,0.1039,0.5021,0.6678,0.7491,0.6485,0.1062
+religion,Catholic,932,Fairness and equality,0.4209,0.0645,0.3347,0.4256,0.5011,0.4206,0.0648
+religion,Catholic,932,Openness to change versus security,0.5003,0.0669,0.4055,0.5047,0.5821,0.4992,0.0646
+religion,Other Christian,135,All primary units,0.4863,0.0453,0.4266,0.4887,0.5435,0.4827,0.044
+religion,Other Christian,135,Primary plus partly equivalent items,0.5341,0.0433,0.4772,0.5372,0.5847,0.5308,0.0422
+religion,Other Christian,135,Self versus community,0.5452,0.0801,0.453,0.55,0.6442,0.5482,0.0848
+religion,Other Christian,135,Authority and tradition,0.4712,0.1499,0.2714,0.4146,0.6565,0.4555,0.1334
+religion,Other Christian,135,Care and reciprocity,0.6347,0.1055,0.4813,0.6435,0.7491,0.6263,0.098
+religion,Other Christian,135,Fairness and equality,0.4212,0.0607,0.3408,0.4261,0.4948,0.4198,0.0581
+religion,Other Christian,135,Openness to change versus security,0.5072,0.0691,0.4134,0.5164,0.5942,0.5053,0.0771
+religion,Muslim,75,All primary units,0.4896,0.0392,0.4338,0.4943,0.5409,0.5434,0.0653
+religion,Muslim,75,Primary plus partly equivalent items,0.5351,0.0382,0.4794,0.5398,0.5843,0.5783,0.0581
+religion,Muslim,75,Self versus community,0.5397,0.0634,0.475,0.5369,0.6203,0.582,0.0865
+religion,Muslim,75,Authority and tradition,0.4749,0.143,0.2393,0.5383,0.6568,0.5975,0.203
+religion,Muslim,75,Care and reciprocity,0.657,0.0672,0.5326,0.6681,0.7491,0.6908,0.0761
+religion,Muslim,75,Fairness and equality,0.4284,0.0552,0.372,0.428,0.4954,0.4927,0.0934
+religion,Muslim,75,Openness to change versus security,0.4995,0.0634,0.4133,0.5001,0.5969,0.5195,0.0834
+religion,Other religion or none,54,All primary units,0.4982,0.045,0.4263,0.5056,0.558,0.5154,0.047
+religion,Other religion or none,54,Primary plus partly equivalent items,0.5456,0.0426,0.4726,0.5486,0.5992,0.5605,0.049
+religion,Other religion or none,54,Self versus community,0.5229,0.1068,0.3268,0.5727,0.6372,0.5278,0.0814
+religion,Other religion or none,54,Authority and tradition,0.5574,0.1385,0.3739,0.6507,0.6565,0.6014,0.1847
+religion,Other religion or none,54,Care and reciprocity,0.6268,0.1048,0.5021,0.6382,0.7489,0.6297,0.0876
+religion,Other religion or none,54,Fairness and equality,0.4262,0.0621,0.3343,0.4352,0.5105,0.4348,0.0622
+religion,Other religion or none,54,Openness to change versus security,0.5268,0.0522,0.4784,0.5193,0.5935,0.5541,0.1008
+Interview language (H2 check),Filipino,541,All primary units,0.495,0.0478,0.4285,0.4999,0.553,0.4992,0.0507
+Interview language (H2 check),Filipino,541,Primary plus partly equivalent items,0.5429,0.0436,0.4845,0.546,0.5951,0.5475,0.0462
+Interview language (H2 check),Filipino,541,Self versus community,0.539,0.0854,0.4222,0.5562,0.6371,0.5389,0.0855
+Interview language (H2 check),Filipino,541,Authority and tradition,0.5232,0.1397,0.3509,0.5385,0.6565,0.5405,0.16
+Interview language (H2 check),Filipino,541,Care and reciprocity,0.6425,0.1025,0.5021,0.6678,0.7489,0.641,0.099
+Interview language (H2 check),Filipino,541,Fairness and equality,0.4254,0.0611,0.346,0.4291,0.5057,0.4295,0.0642
+Interview language (H2 check),Filipino,541,Openness to change versus security,0.5095,0.0643,0.4131,0.5124,0.5935,0.5138,0.0754

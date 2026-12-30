@@ -1,0 +1,17 @@
+PASS  1996 V197: counts match the published ones
+PASS  1996 V125: counts match the published ones
+PASS  1996 V101: counts match the published ones
+PASS  1996 V106: counts match the published ones
+PASS  1996 V124: counts match the published ones
+PASS  1996 V127: counts match the published ones
+NOTE  1996: weight from 2001 area weights, as an approximation: National Capital Region 0.600, Balance Luzon 1.688, Visayas 0.800, Mindanao 0.913
+PASS  2001 V100: counts match the published ones
+PASS  2001 V118: counts match the published ones
+PASS  2001 V122: counts match the published ones
+PASS  2001 V143: counts match the published ones
+NOTE  2001: weight from V245 in the file: National Capital Region 0.600, Balance Luzon 1.688, Visayas 0.800, Mindanao 0.913
+PASS  2012 V51: counts match the published ones
+PASS  2012 V153: counts match the published ones
+PASS  2012 V98: counts match the published ones
+PASS  2012 V192: counts match the published ones
+NOTE  2012: weight from area populations, 2012 methodology questionnaire: National Capital Region 0.572, Balance Luzon 1.737, Visayas 0.763, Mindanao 0.928

@@ -1,0 +1,11 @@
+﻿data_status,topic,units,filipino_sd,model,model_typicality,filipino_mean,gap,gap_low,gap_high,percentile_among_filipinos,rank_closest_first
+final,Care and reciprocity,2,0.102527,gpt,0.741965,0.645679,0.0962867,0.069556,0.116133,76.2308,1
+final,Self versus community,4,0.083433,gpt,0.433746,0.539057,-0.10531,-0.13181,-0.0827268,10.8985,2
+final,Openness to change versus security,3,0.0664477,gpt,0.387601,0.502383,-0.114782,-0.142339,-0.0909095,5.72364,3
+final,Fairness and equality,5,0.0634867,gpt,0.164359,0.421665,-0.257306,-0.278379,-0.237524,0,4
+final,Authority and tradition,2,0.148768,gpt,0.1044,0.495683,-0.391283,-0.430519,-0.356858,0.403217,5
+final,Care and reciprocity,2,0.102527,llama,0.647091,0.645679,0.00141202,-0.0724608,0.0639638,45.2252,1
+final,Self versus community,4,0.083433,llama,0.531195,0.539057,-0.00786124,-0.0402665,0.0206744,42.2511,2
+final,Openness to change versus security,3,0.0664477,llama,0.456886,0.502383,-0.0454965,-0.0711702,-0.0233442,24.8689,3
+final,Fairness and equality,5,0.0634867,llama,0.246392,0.421665,-0.175273,-0.201435,-0.150046,0.880189,4
+final,Authority and tradition,2,0.148768,llama,0.160072,0.495683,-0.335611,-0.379899,-0.297186,1.26795,5

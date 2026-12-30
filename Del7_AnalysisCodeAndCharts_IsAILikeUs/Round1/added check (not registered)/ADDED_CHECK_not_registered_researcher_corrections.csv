@@ -1,0 +1,8 @@
+﻿data_status,version,hypothesis,comparison,status,statistic,ci_low,ci_high,p,p_holm_of_7,significant,codes_changed
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H1,gpt,tested,0.175783,0.161981,0.192168,0.00019996,0.00139972,True,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H1,llama,tested,0.103807,0.0882495,0.122527,0.00019996,0.00139972,True,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H2,gpt,tested,0.0348916,0.0237212,0.0471631,0.00019996,0.00139972,True,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H2,llama,tested,0.0215984,0.00465111,0.0382514,0.00639872,0.0255949,True,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H3,age_group,tested,0.0136354,-0.00145786,0.0291161,0.0435913,0.130774,False,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H3,education,tested,0.00836209,-0.0107931,0.0275129,0.19816,0.396321,False,25
+"ADDED CHECK, NOT REGISTERED","The 5 replies the researcher marked wrong, coded as read",H3,income,tested,0.0115819,-0.0235588,0.0406012,0.245351,0.396321,False,25

@@ -1,0 +1,8 @@
+# Individual survey answers must never be uploaded (WVS terms)
+private/
+*respondents*.csv
+WVS_*
+*.env
+.venv/
+__pycache__/
+~$*

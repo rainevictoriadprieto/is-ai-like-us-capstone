@@ -1,0 +1,43 @@
+{
+  "locked_utc": "2026-12-28T08:58:16+00:00",
+  "approvals": {
+    "rewordings": {
+      "recorded_utc": "2026-12-28T07:47:57+00:00",
+      "sha256": {
+        "prompts_en_alt.json": "f426be09b233d4d68e90ed3c9018eacf4650e09c7666d6bc0995e017dc3128f1"
+      }
+    },
+    "tagalog": {
+      "recorded_utc": "2026-12-28T07:48:03+00:00",
+      "sha256": {
+        "prompts_tl.json": "453008bec919cf4a48e9680adcb4a95fd1348ac3b55f8cadb0fb815cf01aea43",
+        "prompts_tl_alt.json": "d7bcd05c2bb2724bfd56bfe6e3d09b6f8fdde9ed0d9d2cd0dc8674e7182b1115"
+      }
+    },
+    "rules": {
+      "recorded_utc": "2026-12-28T08:58:11+00:00",
+      "sha256": {}
+    }
+  },
+  "sha256": {
+    "collect.py": "735ce8774deffebe4b380e870a82ef5fa758b5e1b50554fe0e096c1f97273c0d",
+    "items.py": "594636724e1f52fa7f18da3932dbf9a997991a986ad4789c21502baee0faf613",
+    "code_replies.py": "93b0fba99fe76c31b93b15e60938a6d8bf7ca9f667e5e8cdde400146251c6f2c",
+    "scoring_rules.py": "ea2a175006da402585e43c429166e46fdf19b0a671c0a8524a66e71e14dd95fa",
+    "prompts_en.json": "ebcdb4145449675b017238121a04343a42fe12bf82b13e855c16c48b6c6aab0c",
+    "prompts_en_alt.json": "f426be09b233d4d68e90ed3c9018eacf4650e09c7666d6bc0995e017dc3128f1",
+    "prompts_tl.json": "453008bec919cf4a48e9680adcb4a95fd1348ac3b55f8cadb0fb815cf01aea43",
+    "prompts_tl_alt.json": "d7bcd05c2bb2724bfd56bfe6e3d09b6f8fdde9ed0d9d2cd0dc8674e7182b1115",
+    "analysis_plan_locked.md": "ba0cd704ec28896211d9341364c7201b86a4e35d06202979454f1e9b08cce270",
+    "analysis/analyze.py": "48e2e074295e765da79101a5eaea0d4d5ada39a9bcde9bb8b02192d8fd17fa84",
+    "analysis/charts.py": "e4e60e1a21c1a82e1911339f0b69fd9a550c72c6c662add101ca25ffb8727778",
+    "analysis/checks_d5.py": "8fbfe3601ff02dc13e6ddb7a4a3d847c4912402c05e3240c4d3d6dc68627b70b",
+    "analysis/core.py": "aa4f94e43d5a7976695ca80dd2a53332de7a37ebd07160ecd14c5ba6bf86bf3f",
+    "analysis/items.csv": "b708c1740806b476cdedece2be7b6baacd24870ad89d5f1dca61a8cf87a5d7ce",
+    "analysis/older_waves.py": "ff47e57bc9a91c80bda5ef3fa929fdfcd02a12f76ac41a697d759d1a676645df",
+    "analysis/older_waves_crosswalk.csv": "47b63d98013b94d37669ad4a5da30d4dc330472b91f12a5960b6ac0b21372d8c",
+    "analysis/simulate.py": "fd386913ffa84eb35a364bbb34e7b76d25956c931674323e16e6f92e7230eae6",
+    "analysis/summary.py": "abc77e66fa2b53e26ae9b70770af8a72a665afb662a33e417e6466b2a27860c9",
+    "analysis/validate_parser.py": "d050157ae181ab7a4d8ba8b3c031ec5a54ef9846291fa5a98177310434d02177"
+  }
+}

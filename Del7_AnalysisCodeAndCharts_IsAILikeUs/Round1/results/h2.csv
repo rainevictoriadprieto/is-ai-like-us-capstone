@@ -1,0 +1,5 @@
+﻿data_status,test,model,reference,english,tagalog,statistic,statistic_low,statistic_high,boot_se,p
+final,H2,gpt,All Filipinos,0.313135,0.348026,0.0348916,0.0237212,0.0471631,0.00597532,0.00019996
+final,,gpt,Interviewed in Filipino (n = 541),0.300261,0.342248,0.0419871,0.0287961,0.0566309,0.00712125,
+final,H2,llama,All Filipinos,0.380836,0.405485,0.0246496,0.00705327,0.0415892,0.00888776,0.00379924
+final,,llama,Interviewed in Filipino (n = 541),0.373272,0.394951,0.0216786,0.00166194,0.0410171,0.010099,
