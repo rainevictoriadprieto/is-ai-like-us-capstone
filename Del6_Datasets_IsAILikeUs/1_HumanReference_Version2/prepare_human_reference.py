@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prepare the Filipino human reference from the WVS Wave 7 Philippines file.
 
-Implements Sections 7.1, 7.2 and Appendices A and D1 of the working paper.
+Implements Section 8.1 and Appendices A and D1 of the working paper.
 
     python prepare_human_reference.py WVS_file.csv items.csv OUTPUT_FOLDER
 
@@ -95,7 +95,7 @@ def main(raw_path, items_path, out_dir):
     out = Path(out_dir); (out / "private").mkdir(parents=True, exist_ok=True)
     meta = pd.read_csv(items_path, encoding="utf-8-sig").set_index("item_code")
     scored = set(meta.index[meta.in_primary == "yes"])
-    # Sensitivity version: partly equivalent items added (Sections 7.1 and 8.5)
+    # Sensitivity version: partly equivalent items added (Sections 8.1 and 9.5)
     wider = set(meta.index[meta.in_partly_equivalent_sensitivity == "yes"])
     def primary_units(keep):
         units = [[i for i in CHILD if i in keep]] + [[i] for i in meta.index if i in keep and i not in CHILD]

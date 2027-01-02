@@ -11,3 +11,5 @@ Raine Victoria D. Prieto
 An embargo until January 31, 2027 was requested for both registrations, so the OSF pages may not open before then. The locked plans are included here so they can be read now.
 
 LOCK.json lists a digital fingerprint (SHA-256) for the plan, the prompts, the scoring rules and the analysis code. The .md plan is the locked file, and the PDF is a copy that is easier to read. The other locked files are in the analysis folder (Del7), under Round1/code and Round2/code.
+
+The locked plans are kept exactly as registered. Where the round one plan names Sections 7.1 to 7.9 of the paper, it uses the numbering of an earlier draft. Those sections are now 8.1 to 8.10, and the README in the analysis folder (Del7) lists which is which. Other section numbers in the plans, such as Section 10, are the plans' own.
