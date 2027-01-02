@@ -2,7 +2,7 @@
 
 Is AI Like Us? A Comparative Mapping of GPT and Llama Value Tendencies and Filipino Value Orientations. Raine Victoria D. Prieto.
 
-**Status:** both rounds are collected and analyzed. Round two's 100-reply sample was coded by hand a second time on January 2, 2027, and all 100 codes matched the first coding. Round one's second coding is due around January 3 to 4, 2027, and results are preliminary until then.
+**Status:** both rounds are collected and analyzed. Each round's 100-reply sample was coded by hand a second time on January 2, 2027, and all 100 codes matched the first coding. These are the final results.
 
 ## What is here
 
