@@ -2,9 +2,9 @@
 
 A Comparative Mapping of GPT and Llama Value Tendencies and Filipino Value Orientations. Capstone project by Raine Victoria D. Prieto.
 
-The study gave GPT-5.4 and Llama 4 Scout the same World Values Survey (WVS) questions that 1,200 Filipinos answered in 2019, in English and Tagalog, and compared the answers.
+The study gave GPT-5.4 and Llama 4 Scout the same World Values Survey (WVS) questions that 1,200 Filipinos answered in 2019, in English and Tagalog, and compared the answers. It is designed to be replicated: the plans, prompts, scoring rules, AI replies and code are here so that others can rerun it, including on newer models.
 
-**Status:** results are preliminary until the second hand coding, due around January 3 to 4, 2027.
+**Status:** results are preliminary until round one's second hand coding, due around January 3 to 4, 2027. Round two's was done on January 2, 2027.
 
 | Folder | What it holds |
 | --- | --- |
